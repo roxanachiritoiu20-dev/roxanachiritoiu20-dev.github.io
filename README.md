@@ -1,1 +1,3 @@
-# roxanachiritoiu20-dev.github.io
+# Roxana Chirițoiu
+
+Pagina din bio: Lista Roxanei, comunitatea „Vorbește cu mine și cu prietenele mele” și întâlnirile online.
